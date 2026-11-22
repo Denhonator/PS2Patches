@@ -6,7 +6,7 @@ patch=1,EE,20165DEC,extended,24110000
 patch=1,EE,20165DF0,extended,24120050
 patch=1,EE,20165DFC,extended,24130001
 
-//My patches
+//Game specific fixes
 patch=1,EE,201019F4,extended,240701C0 //Init
 patch=1,EE,201019FC,extended,24090032 //Init
 patch=1,EE,20101A04,extended,24050002 //Init
@@ -23,12 +23,12 @@ patch=1,EE,20105290,extended,00031803 //Overlay?
 patch=1,EE,201052B8,extended,24A57200 //Overlay?
 patch=1,EE,20105A10,extended,00031803 //UI
 patch=1,EE,20105A38,extended,24A57200 //UI
-patch=1,EE,20101B44,extended,24070720 //Screen effect
-patch=1,EE,20101B4C,extended,240901C0 //Screen effect
-patch=1,EE,20101B74,extended,24070720 //Screen effect
-patch=1,EE,20101B7C,extended,240901C0 //Screen effect
-patch=1,EE,20101BB4,extended,24070720 //Screen effect
-patch=1,EE,20101BE4,extended,24070720 //Screen effect
+patch=1,EE,20101B44,extended,24070720 //Frame clear
+patch=1,EE,20101B4C,extended,240901C0 //Frame clear
+patch=1,EE,20101B74,extended,24070720 //Frame clear
+patch=1,EE,20101B7C,extended,240901C0 //Frame clear
+patch=1,EE,20101BB4,extended,24070720 //Frame clear
+patch=1,EE,20101BE4,extended,24070720 //Frame clear
 patch=1,EE,201048C8,extended,00021003 //idk
 patch=1,EE,201048F4,extended,24A57200 //idk
 patch=1,EE,20105860,extended,00031803 //idk
