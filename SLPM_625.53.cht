@@ -70,6 +70,10 @@ Game Specific 480p Fixes
 202A189C 01600280 //Ambush effect scaling
 20112478 240D1080 //Acid effect scaling
 20112464 240200E0 //Acid effect scaling
+20117C24 3C014200 //Water effect scaling
+20117C50 00021003 //Water effect scaling
+20117CE8 2C4201C0 //Water effect scaling
+20117CF4 240201BF //Water effect scaling
 20103F40 00031803
 20102D80 00031803
 20102DB0 24A57200
