@@ -6,15 +6,28 @@ patch=1,EE,2016D564,word,24110000
 patch=1,EE,2016D568,word,24120050
 patch=1,EE,2016D574,word,24130001
 
+// Single Buffer 32 bit
+patch=1,EE,2016DA78,word,00063403
+patch=1,EE,2016F1CC,word,0002147F
+patch=1,EE,2014B19C,word,24030000 //8c0
+patch=1,EE,20106664,word,24050000 //8c0
+patch=1,EE,20112430,word,240F0000 //8c0
+patch=1,EE,20134DA4,word,24110000 //8c0
+patch=1,EE,20117224,word,24020000 //8c0
+
 // My patches
 patch=1,EE,20103F68,word,24A57200
 patch=1,EE,20103D1C,word,24A57200
 patch=1,EE,201053D8,word,24427200
 patch=1,EE,20104A18,word,24427200
 patch=1,EE,201629A4,word,24090032 //Init
-patch=1,EE,201629A8,word,240A0002 //Init
+patch=1,EE,201629A8,word,240A0001 //Init
 patch=1,EE,201629AC,word,240701C0 //Init
 patch=1,EE,20162AB0,word,24057200 //Init
+//patch=1,EE,20100C90,word,24080002 //Init ztest
+patch=1,EE,20100C94,word,24090032 //Init
+//patch=1,EE,20100C98,word,240A0002 //Init
+patch=1,EE,20100C9C,word,24050001 //Init
 patch=1,EE,20104E10,word,00031900 //Not needed?
 patch=1,EE,20104E18,word,24637200 //Not needed?
 patch=1,EE,20104C10,word,00021100 //Not needed?
@@ -66,10 +79,6 @@ patch=1,EE,2010565C,word,000A2100 //Map scaling
 patch=1,EE,20105168,word,00043900 //Map scaling
 patch=1,EE,20104A10,word,00021100 //Water scaling
 patch=1,EE,20100C8C,word,240701C0
-//patch=1,EE,20100C90,word,24080002
-patch=1,EE,20100C94,word,24090032
-//patch=1,EE,20100C98,word,240A0002
-patch=1,EE,20100C9C,word,24050002
 
 // Init constants
 patch=1,EE,20100100,word,4480E000
