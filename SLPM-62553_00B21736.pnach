@@ -7,13 +7,187 @@ patch=1,EE,2016D568,word,24120050
 patch=1,EE,2016D574,word,24130001
 
 // Single Buffer 32 bit
-patch=1,EE,2016DA78,word,00063403
-patch=1,EE,2016F1CC,word,0002147F
+patch=1,EE,2016DA78,word,00063403 //First frame buffer only
 patch=1,EE,2014B19C,word,24030000 //8c0
 patch=1,EE,20106664,word,24050000 //8c0
-patch=1,EE,20112430,word,240F0000 //8c0
+//patch=1,EE,20112430,word,240F0000 //8c0
+patch=1,EE,2011243C,word,240F0000 //8c0
 patch=1,EE,20134DA4,word,24110000 //8c0
 patch=1,EE,20117224,word,24020000 //8c0
+// 16 bit display buffer copy
+patch=1,EE,00100314,word,24040000
+patch=1,EE,00100494,word,0C08A92C
+patch=1,EE,001004B0,word,0C08A948
+patch=1,EE,001004C0,word,AEC2027C
+patch=1,EE,0022A4B0,word,3C040024
+patch=1,EE,0022A4B4,word,2484BA80
+patch=1,EE,0022A4B8,word,3C080001
+patch=1,EE,0022A4BC,word,3508148C
+patch=1,EE,0022A4C0,word,AC880010
+patch=1,EE,0022A4C4,word,AC880038
+patch=1,EE,0022A4C8,word,3C092024
+patch=1,EE,0022A4CC,word,2529BA80
+patch=1,EE,0022A4D0,word,240A0001
+patch=1,EE,0022A4D4,word,3C0B0003
+patch=1,EE,0022A4D8,word,AD2A0074
+patch=1,EE,0022A4DC,word,AD2A0164
+patch=1,EE,0022A4E0,word,AD2B00D0
+patch=1,EE,0022A4E4,word,AD2B01C0
+patch=1,EE,0022A4E8,word,AD2B0130
+patch=1,EE,0022A4EC,word,AD2B0220
+patch=1,EE,0022A4F0,word,8C850280
+patch=1,EE,0022A4F4,word,27BDFFE0
+patch=1,EE,0022A4F8,word,FFBF0000
+patch=1,EE,0022A4FC,word,0C05B6B8
+patch=1,EE,0022A500,word,00000000
+patch=1,EE,0022A504,word,DFBF0000
+patch=1,EE,0022A508,word,27BD0020
+patch=1,EE,0022A50C,word,08040916
+patch=1,EE,0022A510,word,24040001
+patch=1,EE,0022A520,word,27BDFFD0
+patch=1,EE,0022A524,word,FFBF0000
+patch=1,EE,0022A528,word,0C05B6D0
+patch=1,EE,0022A52C,word,0000202D
+patch=1,EE,0022A530,word,FFA20008
+patch=1,EE,0022A534,word,3C040023
+patch=1,EE,0022A538,word,0C05BCBA
+patch=1,EE,0022A53C,word,2484A560
+patch=1,EE,0022A540,word,DFA20008
+patch=1,EE,0022A544,word,DFBF0000
+patch=1,EE,0022A548,word,03E00008
+patch=1,EE,0022A54C,word,27BD0030
+patch=1,EE,0022A560,word,0000800C
+patch=1,EE,0022A564,word,10000000
+patch=1,EE,0022A568,word,0000000E
+patch=1,EE,0022A56C,word,00000000
+patch=1,EE,0022A570,word,020A008C
+patch=1,EE,0022A574,word,00000000
+patch=1,EE,0022A578,word,0000004C
+patch=1,EE,0022A57C,word,00000000
+patch=1,EE,0022A580,word,00030000
+patch=1,EE,0022A584,word,00000000
+patch=1,EE,0022A588,word,00000047
+patch=1,EE,0022A58C,word,00000000
+patch=1,EE,0022A590,word,68128000
+patch=1,EE,0022A594,word,0000000A
+patch=1,EE,0022A598,word,00000006
+patch=1,EE,0022A59C,word,00000000
+patch=1,EE,0022A5A0,word,00000000
+patch=1,EE,0022A5A4,word,00000000
+patch=1,EE,0022A5A8,word,0000003F
+patch=1,EE,0022A5AC,word,00000000
+patch=1,EE,0022A5B0,word,71603524
+patch=1,EE,0022A5B4,word,60712435
+patch=1,EE,0022A5B8,word,00000044
+patch=1,EE,0022A5BC,word,00000000
+patch=1,EE,0022A5C0,word,00000001
+patch=1,EE,0022A5C4,word,00000000
+patch=1,EE,0022A5C8,word,00000045
+patch=1,EE,0022A5CC,word,00000000
+patch=1,EE,0022A5D0,word,00000116
+patch=1,EE,0022A5D4,word,00000000
+patch=1,EE,0022A5D8,word,00000000
+patch=1,EE,0022A5DC,word,00000000
+patch=1,EE,0022A5E0,word,80808080
+patch=1,EE,0022A5E4,word,3F800000
+patch=1,EE,0022A5E8,word,00000001
+patch=1,EE,0022A5EC,word,00000000
+patch=1,EE,0022A5F0,word,00000000
+patch=1,EE,0022A5F4,word,00000000
+patch=1,EE,0022A5F8,word,00000003
+patch=1,EE,0022A5FC,word,00000000
+patch=1,EE,0022A600,word,72006C00
+patch=1,EE,0022A604,word,00000000
+patch=1,EE,0022A608,word,00000005
+patch=1,EE,0022A60C,word,00000000
+patch=1,EE,0022A610,word,1C002800
+patch=1,EE,0022A614,word,00000000
+patch=1,EE,0022A618,word,00000003
+patch=1,EE,0022A61C,word,00000000
+patch=1,EE,0022A620,word,8E009400
+patch=1,EE,0022A624,word,00000000
+patch=1,EE,0022A628,word,00000005
+patch=1,EE,0022A62C,word,00000000
+
+// FUN_001067E8: replace with two 224-line PSMCT32 readbacks
+patch=1,EE,001067E8,word,0808A98C
+patch=1,EE,001067EC,word,00000000
+
+// Cave at 0x22A630
+// Prologue
+patch=1,EE,0022A630,word,27BDFF80 // addiu sp,sp,-0x80
+patch=1,EE,0022A634,word,FFB00070 // sd s0,0x70(sp)
+patch=1,EE,0022A638,word,0080802D // move s0,a0
+patch=1,EE,0022A63C,word,FFBF0078 // sd ra,0x78(sp)
+
+// First half: source Y = 0, height = 224
+patch=1,EE,0022A640,word,86050004 // lh a1,4(s0)       source base
+patch=1,EE,0022A644,word,2406000A // li a2,10          FBW = 640
+patch=1,EE,0022A648,word,0000382D // move a3,zero      PSMCT32
+patch=1,EE,0022A64C,word,86080008 // lh t0,8(s0)       source X
+patch=1,EE,0022A650,word,0000482D // move t1,zero      source Y = 0
+patch=1,EE,0022A654,word,860A000C // lh t2,0xc(s0)     width
+patch=1,EE,0022A658,word,240B00E0 // li t3,0xe0        height = 224
+patch=1,EE,0022A65C,word,03A0202D // move a0,sp
+patch=1,EE,0022A660,word,0C05B836 // jal FUN_0016e0d8
+patch=1,EE,0022A664,word,00000000 // nop
+
+patch=1,EE,0022A668,word,0C087108 // jal FlushCache
+patch=1,EE,0022A66C,word,0000202D // move a0,zero
+patch=1,EE,0022A670,word,8E050000 // lw a1,0(s0)       destination
+patch=1,EE,0022A674,word,0C05B8E6 // jal FUN_0016e398
+patch=1,EE,0022A678,word,03A0202D // move a0,sp
+patch=1,EE,0022A67C,word,0000202D // move a0,zero
+patch=1,EE,0022A680,word,0C05B6F6 // jal FUN_0016dbd8
+patch=1,EE,0022A684,word,0000282D // move a1,zero
+
+// Second half: source Y = 224, height = 224
+patch=1,EE,0022A688,word,86050004 // lh a1,4(s0)       source base
+patch=1,EE,0022A68C,word,2406000A // li a2,10          FBW = 640
+patch=1,EE,0022A690,word,0000382D // move a3,zero      PSMCT32
+patch=1,EE,0022A694,word,86080008 // lh t0,8(s0)       source X
+patch=1,EE,0022A698,word,240900E0 // li t1,0xe0        source Y = 224
+patch=1,EE,0022A69C,word,860A000C // lh t2,0xc(s0)     width
+patch=1,EE,0022A6A0,word,240B00E0 // li t3,0xe0        height = 224
+patch=1,EE,0022A6A4,word,03A0202D // move a0,sp
+patch=1,EE,0022A6A8,word,0C05B836 // jal FUN_0016e0d8
+patch=1,EE,0022A6AC,word,00000000 // nop
+
+patch=1,EE,0022A6B0,word,0C087108 // jal FlushCache
+patch=1,EE,0022A6B4,word,0000202D // move a0,zero
+patch=1,EE,0022A6B8,word,8E050000 // lw a1,0(s0)
+patch=1,EE,0022A6BC,word,3C0C0008 // lui t4,0x0008
+patch=1,EE,0022A6C0,word,358CC000 // ori t4,t4,0xc000
+patch=1,EE,0022A6C4,word,00AC2821 // addu a1,a1,t4    destination += 0x8c000
+patch=1,EE,0022A6C8,word,0C05B8E6 // jal FUN_0016e398
+patch=1,EE,0022A6CC,word,03A0202D // move a0,sp
+patch=1,EE,0022A6D0,word,0000202D // move a0,zero
+patch=1,EE,0022A6D4,word,0C05B6F6 // jal FUN_0016dbd8
+patch=1,EE,0022A6D8,word,0000282D // move a1,zero
+
+// Epilogue
+patch=1,EE,0022A6DC,word,DFB00070 // ld s0,0x70(sp)
+patch=1,EE,0022A6E0,word,DFBF0078 // ld ra,0x78(sp)
+patch=1,EE,0022A6E4,word,03E00008 // jr ra
+patch=1,EE,0022A6E8,word,27BD0080 // addiu sp,sp,0x80
+
+// flash effect: texture PSM 2 (CT16) via flag 0x4000, others keep PSM 1
+patch=1,EE,0010583C,word,0808A9D8
+patch=1,EE,00112428,word,24034003
+patch=1,EE,00112430,word,240F1180
+patch=1,EE,0011243C,word,240F1180
+patch=1,EE,0022A760,word,30A30001
+patch=1,EE,0022A764,word,10600006
+patch=1,EE,0022A768,word,00000000
+patch=1,EE,0022A76C,word,30A34000
+patch=1,EE,0022A770,word,0003182B
+patch=1,EE,0022A774,word,24630001
+patch=1,EE,0022A778,word,10000002
+patch=1,EE,0022A77C,word,00000000
+patch=1,EE,0022A780,word,24030013
+patch=1,EE,0022A784,word,A7A300B4
+patch=1,EE,0022A788,word,08041611
+patch=1,EE,0022A78C,word,00000000
 
 // My patches
 patch=1,EE,20103F68,word,24A57200
@@ -24,10 +198,11 @@ patch=1,EE,201629A4,word,24090032 //Init
 patch=1,EE,201629A8,word,240A0001 //Init
 patch=1,EE,201629AC,word,240701C0 //Init
 patch=1,EE,20162AB0,word,24057200 //Init
-//patch=1,EE,20100C90,word,24080002 //Init ztest
+patch=1,EE,20100C90,word,24080000 //Init ztest
 patch=1,EE,20100C94,word,24090032 //Init
 //patch=1,EE,20100C98,word,240A0002 //Init
 patch=1,EE,20100C9C,word,24050001 //Init
+patch=1,EE,20100C8C,word,240701C0 //Init
 patch=1,EE,20104E10,word,00031900 //Not needed?
 patch=1,EE,20104E18,word,24637200 //Not needed?
 patch=1,EE,20104C10,word,00021100 //Not needed?
@@ -45,31 +220,39 @@ patch=1,EE,20100DE4,word,240901C0 //Frame clear
 patch=1,EE,20100E14,word,240901C0 //Frame clear
 patch=1,EE,20100DDC,word,24070720 //Frame clear
 patch=1,EE,20100E0C,word,24070720 //Frame clear
-patch=1,EE,20105834,word,24020002 //Rotating texture depth
+patch=1,EE,20105834,word,24020001 //Rotating texture depth
 patch=1,EE,20134D78,word,24050001 //Transition effect init size
 patch=1,EE,2013505C,word,2A020004 //Transition effect repeat
 patch=1,EE,20135180,word,2A230004 //Transition effect repeat
 patch=1,EE,20134F78,word,240501C0 //Transition effect scaling
 patch=1,EE,20134E1C,word,240B01C0 //Transition effect scaling
 patch=1,EE,20134DC8,word,240B01C0 //Transition effect scaling
+patch=1,EE,201351A8,word,240501C0 //Transition effect scaling
 patch=1,EE,20134F64,word,240300E0 //Transition effect scaling
 patch=1,EE,20134FD0,word,00021000 //Transition effect scaling
 patch=1,EE,20134FD8,word,24421004 //Transition effect scaling
-patch=1,EE,20134E28,word,3C050111 //Transition effect scaling
-patch=1,EE,201351AC,word,24422840 //Transition effect scaling
-patch=1,EE,2013502C,word,24632840 //Transition effect scaling
+patch=1,EE,20134E28,word,3C05011D //Transition effect scaling
+patch=1,EE,001351EC,word,3C01010D //Transition effect scaling
+patch=1,EE,201351AC,word,24423040 //Transition effect scaling
+patch=1,EE,2013502C,word,24633040 //Transition effect scaling
 patch=1,EE,2014B358,word,24721000 //Ambush effect scaling
+patch=1,EE,2014B360,word,24911000 //Ambush effect scaling
 patch=1,EE,2014B3C4,word,26520100 //Ambush effect scaling
+patch=1,EE,2014B3D4,word,26310100 //Ambush effect scaling
 patch=1,EE,2014B348,word,00101A00 //Ambush effect scaling
 patch=1,EE,2014B364,word,241E00B0 //Ambush effect scaling
-patch=1,EE,2014B1AC,word,24090160 //Ambush effect scaling
+patch=1,EE,2014B1AC,word,240901C0 //Ambush effect scaling
 patch=1,EE,202A189C,word,01600280 //Ambush effect scaling
+patch=1,EE,2014B400,word,24060160 //Ambush effect scaling
+patch=1,EE,2014B3B0,word,24030000 //Ambush effect scaling
+patch=1,EE,0014B404,word,24070000 //Ambush effect scaling
 patch=1,EE,20112478,word,240D1080 //Acid effect scaling
 patch=1,EE,20112464,word,240200E0 //Acid effect scaling
 patch=1,EE,20117C24,word,3C014200 //Water effect scaling
 patch=1,EE,20117C50,word,00021003 //Water effect scaling
 patch=1,EE,20117CE8,word,2C4201C0 //Water effect scaling
 patch=1,EE,20117CF4,word,240201BF //Water effect scaling
+patch=1,EE,20116EBC,word,241E01C0 //Water effect scaling
 patch=1,EE,20103F40,word,00031803
 patch=1,EE,20102D80,word,00031803
 patch=1,EE,20102DB0,word,24A57200
@@ -78,7 +261,6 @@ patch=1,EE,201051D4,word,00021303 //Camera scaling
 patch=1,EE,2010565C,word,000A2100 //Map scaling
 patch=1,EE,20105168,word,00043900 //Map scaling
 patch=1,EE,20104A10,word,00021100 //Water scaling
-patch=1,EE,20100C8C,word,240701C0
 
 // Init constants
 patch=1,EE,20100100,word,4480E000
